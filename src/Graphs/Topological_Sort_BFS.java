@@ -14,7 +14,7 @@ public class Topological_Sort_BFS{
 
     // Creates the directed graph used by the example.
     static void createGraph(ArrayList<Edge> graph[]){
-    for(int i=0;i<graph.length;i++){
+    for(int i=0;i<graph.length;i++){ 
         graph[i] = new ArrayList<>();
     }
 

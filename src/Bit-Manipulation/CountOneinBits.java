@@ -1,5 +1,3 @@
-package bit_manipulation;
-
 
 public class CountOneinBits{
     public static void main(String[] args) {

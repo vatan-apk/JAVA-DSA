@@ -1,6 +1,4 @@
-package bit_manipulation;
-
-import java.util.*;
+// package bit_manipulation;
 
 public class ClearRangeofBits{
     public static void main(String[] args) {

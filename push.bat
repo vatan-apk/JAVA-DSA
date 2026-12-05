@@ -1,5 +1,5 @@
 @echo off
 git add .
-git commit -m "Graph Learning"
+git commit -m " LinkedList practicing"
 git push
 pause
